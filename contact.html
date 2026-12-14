@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Personal portfolio website">
+        <title>Contact | Your Name</title>
+        <link rel="stylesheet" href="css/contact.css">
+        <link rel="stylesheet" href="css/theme.css">
+    </head>
+    <body>
+        <header class="topbar">
+            <div class="wrap nav">
+                <a class="brand" href="index.html"><span>C.R. Karthikeyan</span></a>
+                <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+                <nav class="links">
+                    <a href="index.html" class="">Home</a>
+                    <a href="about.html" class="">About</a>
+                    <a href="projects.html" class="">Projects</a>
+                    <a href="certificates.html" class="">Certificates</a>
+                    <a href="resume.html" class="">Resume</a>
+                    <a href="contact.html" class="active">Contact</a>
+                </nav>
+            </div>
+        </header>
+        <span class="orb one"></span>
+        <span class="orb two"></span>
+        <main class="wrap">
+            <header class="page-head reveal">
+                <div class="eyebrow">SAY HELLO</div>
+                <h1>Let's make<br><span class="gradient">something great.</span></h1>
+                <p class="muted">Have an opportunity, collaboration or just want to connect? Send a message.</p>
+            </header>
+            <section class="contact-layout section">
+                <div class="panel contact-info reveal">
+                    <div class="eyebrow">CONTACT DETAILS</div>
+                    <h2>Get in touch.</h2>
+                    <p class="muted">I'm open to learning opportunities, feedback and beginner-friendly collaborations.</p>
+                    <p>✉ <a href="mailto:you@example.com">crkartikeyan@gmail.com</a></p>
+                    <p>⌘ <a href="https://github.com/Karthik2003cse" target="_blank" rel="noreferrer">GitHub profile ↗</a></p>
+                    <p>◎ <a href="https://www.linkedin.com/in/karthikeyancr03/" target="_blank" rel="noreferrer">LinkedIn ↗</a></p>
+                </div>
+                <form class="panel contact-form reveal" id="contactForm">
+                    <label>Your name<input name="name" required placeholder="Enter your name"></label>
+                    <label>Email address<input type="email" name="email" required placeholder="you@example.com"></label>
+                    <label>Subject<input name="subject" required placeholder="What is this about?"></label>
+                    <label>Message<textarea name="message" rows="5" required placeholder="Write your message..."></textarea></label>
+                    <button class="btn" type="submit">Prepare email ↗</button>
+                    <p class="form-note muted" id="formNote">This demo opens your email application; it does not store or send messages on a server.</p>
+                </form>
+            </main>
+            <footer class="footer">
+                <div class="wrap">
+                    <span>© <span id="year"></span> C.R. Karthikeyan. Built with curiosity.</span>
+                    <span>HTML · CSS · JavaScript</span>
+                </div>
+            </footer>
+            <script src="js/contact.js"></script>
+        </body>
+</html>
